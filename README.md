@@ -4,7 +4,7 @@
 
 示例用的是公开角色 Victoria Rubin，模型已放弃版权（CC0）。三维展厅：[ruochu-hall](https://github.com/ruochuawa/ruochu-hall)。
 
-和 AI 助手协作。检测怎么认部位、先看哪一项，由我定；代码主要由 AI 生成，我负责试用、找问题和验收。
+和 AI 助手协作。陷腿怎么量，沿用 Claude 先前定下的尺子；部位识别、回归脚本和这份说明由 Grok 写。我负责提要求、试用、找问题和验收。
 
 ## 先看这次的结果
 
